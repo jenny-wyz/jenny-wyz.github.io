@@ -32,6 +32,13 @@ Listen:
 - The Doors - Break On Through
 - Jimi Hendrix - 1983... (A Merman I Should Turn to Be)
 
+#### Folk Rock
+- folk/country melody + drum, bass
+
+E.g.
+- Mr. Trambourine Man - The Byrd
+- California Dreaming - Mamas papas
+
 #### Art Rock
 - Integrates classical music (concepts)
 - Rather complex harmony & structure
@@ -52,6 +59,7 @@ Listen:
 Listen:
 - Pink Floyd - Shine On You Crazy Diamond
 - Genesis - Dancing with the Moonlit Knight
+- Yes - Roundabout
 
 #### Post Rock
 - More chill, atmospheric
@@ -65,7 +73,7 @@ Listen:
 
 #### Math Rock
 - Complex, diverse rhythms
-  - 数拍子困难
+  - hard to follow/count beats
 - Multi-rhythmic guitar, polyphonic bass
 - (insp. by post-hardcore, noise rock)
 
@@ -76,3 +84,11 @@ Listen:
 #### Post Hardcore
 - Complex, constant guitar / drum flow
 - Maybe raspy vocals
+
+#### Indie Rock
+- vs. Alt Rock: indie = more “bouncy”?
+
+E.g.
+- Crystalised - The xx
+- Crutch - Pinback
+-
