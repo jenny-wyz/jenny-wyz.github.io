@@ -1,7 +1,7 @@
 ---
 title: "Pumpkin soup"
 date: 2026-11-15
-weight: 11
+weight: 14
 group: "Soup"
 group_weight: 2
 notion_id: 419ef088fb8b8063a32defa4a7e47992
